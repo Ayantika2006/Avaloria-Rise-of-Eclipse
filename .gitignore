@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+.venv/
+
+# Build / generated files
+dist/
+build/
+coverage/
+
+# Environment / secrets
+.env
+.env.*
+
+# IDE / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Development / debugging artifacts
+debug_*.js
+debug_*.png
+probe_*.png
+
+# Local asset backups
+resourceBackup/
+server_log.txt
