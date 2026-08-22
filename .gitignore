@@ -28,3 +28,6 @@ probe_*.png
 # Local asset backups
 resourceBackup/
 server_log.txt
+
+# Original asset archives
+*.zip
